@@ -2,7 +2,7 @@
 
 Modern Linux Web Hosting Control Panel
 
-Eenos is a powerful, secure and high-performance web hosting
+Eenos is a powerful, secure, and high-performance web hosting
 control panel designed for hosting providers, developers,
 and system administrators.
 
@@ -23,9 +23,9 @@ Our areas of development include:
 ## Official Links
 
 - [Website](https://eenos.com/)
+- [Documentation](https://docs.eenos.com/)
 - [Blog](https://eenos.com/blog/)
 - [GitHub](https://github.com/eenos-dev)
-- [GitLab](https://gitlab.com/eenos)
 
 ---
 
